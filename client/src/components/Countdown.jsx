@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { googleCalUrl } from '../utils';
+import { Rings } from './Ornaments';
 import { burst, vibrate } from '../effects';
 import { scratchStart, scratchLevel, scratchStop, chime } from '../sound';
 
@@ -132,9 +133,14 @@ export default function Countdown({ data }) {
   return (
     <div className="countdown">
       <ScratchCard>
-        <span className="scratch__rings">💍</span>
-        <p className="eyebrow eyebrow--sm">Save the date · {data.dayLabel}</p>
-        <p className="scratch__date">{data.dateLabel}</p>
+              <Rings size={40} className="scratch__rings" />
+        <p className="script scratch__title">Save the Date</p>
+        <div className="sd">
+          <span className="sd__side">{data.dayLabel}</span>
+          <span className="sd__day">28</span>
+          <span className="sd__side">2026</span>
+        </div>
+        <p className="sd__month">December</p>
         <p className="scratch__time">{ev.time} · {ev.venue}</p>
       </ScratchCard>
 
