@@ -148,7 +148,9 @@ export default function App() {
           {couple.map((p, i) => (
             <Reveal key={p.role} delay={i * 160} variant={i ? 'right' : 'left'} className="person">
               <div className="portrait">
-                {p.photo ? <img src={p.photo} alt={p.name} /> : <span className="script">{p.name[0]}</span>}
+                {p.photo
+  ? <img src={p.photo} alt={p.fullName} width="240" height="240" loading="lazy" decoding="async" />
+  : <span className="script">{p.name[0]}</span>}
               </div>
               <p className="eyebrow eyebrow--sm">{p.role}</p>
               <h3 className="person__name">{p.fullName}</h3>
