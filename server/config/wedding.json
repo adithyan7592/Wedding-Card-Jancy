@@ -1,6 +1,6 @@
 {
-"bride": { "name": "Jancy", "fullName": "Jancy Joy", "photo": "" },
-"groom": { "name": "Aswin", "fullName": "Aswin Jacob", "photo": "" },
+"bride": { "name": "Jancy", "fullName": "Jancy Joy", "photo": "/bride.webp" },
+"groom": { "name": "Aswin", "fullName": "Aswin Jacob", "photo": "/groom.webp" },
   "dateISO": "2026-12-28T16:00:00+05:30",
   "dateLabel": "28th December 2026",
   "dayLabel": "Monday",
