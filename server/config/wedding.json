@@ -12,28 +12,28 @@
     "text": "Love is patient, love is kind. It always protects, always trusts, always hopes, always perseveres.",
     "ref": "1 Corinthians 13 : 4 – 7"
   },
-  "events": [
-    {
-      "key": "wedding",
-      "title": "Holy Matrimony",
-      "time": "4:00 PM",
-      "venue": "St. Antony's Church",
-      "address": "Karottukara, Puthenvelikara",
-      "mapUrl": "https://maps.app.goo.gl/C8oyzGpmpPaYUw6y7?g_st=aw",
-      "startISO": "2026-12-28T16:00:00+05:30",
-      "endISO": "2026-12-28T18:00:00+05:30"
-    },
-    {
-      "key": "reception",
-      "title": "Reception",
-      "time": "7:00 PM",
-      "venue": "Reverie",
-      "address": "Marthoma Church Rd, opp. Samooham High School, North Paravur (near KMK Junction)",
-      "mapUrl": "https://maps.app.goo.gl/Sz4NuA8fr5HCQC5d8?g_st=aw",
-      "startISO": "2026-12-28T19:00:00+05:30",
-      "endISO": "2026-12-28T22:00:00+05:30"
-    }
-  ],
+"events": [
+  {
+    "key": "wedding",
+    "title": "Holy Matrimony",
+    "time": "4:00 PM",
+    "venue": "St. Antony's Church",
+    "address": "Karottukara, Puthenvelikara",
+    "mapUrl": "https://maps.app.goo.gl/Sz4NuA8fr5HCQC5d8?g_st=aw",
+    "startISO": "2026-12-28T16:00:00+05:30",
+    "endISO": "2026-12-28T18:00:00+05:30"
+  },
+  {
+    "key": "reception",
+    "title": "Reception",
+    "time": "7:00 PM",
+    "venue": "Reverie",
+    "address": "Marthoma Church Rd, opp. Samooham High School, North Paravur (near KMK Junction)",
+    "mapUrl": "https://maps.app.goo.gl/C8oyzGpmpPaYUw6y7?g_st=aw",
+    "startISO": "2026-12-28T19:00:00+05:30",
+    "endISO": "2026-12-28T22:00:00+05:30"
+  }
+],
   "family": {
     "house": "Kudiyirikal House",
     "address": "Karottukara, Puthenvelikara P.O.",
